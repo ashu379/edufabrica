@@ -7,8 +7,8 @@ import ISO27001 from "../assests/ISO27001.png";
 import R from "../assests/R.avif";
 import CPD from "../assests/CPD.jpeg";
 import StartupIndia from "../assests/startup_india.png";
-import ISO21 from "../assests/ISO.jPEG";
-import Image from 'next/image';
+import ISO21 from "../assests/ISO.jpeg";
+
 
 const accreditations = [
   {
